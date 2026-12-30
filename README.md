@@ -43,6 +43,3 @@ Total: Rs. 831.60
 - There is no user login, staff tracking, or receipt printing.
 - Discount percentage applies to the whole bill; item-level discounts are not supported.
 
-## License
-
-Add your preferred license here (for example, MIT).
